@@ -1,4 +1,4 @@
-# When I load the plugin it errors with "Plugin performed restricted action.."
+### When I load the plugin it errors with "Plugin performed restricted action.."
 This warning is caused by BungeeCord's security manager which attempts to increase the overall code quality of plugins. Specifically this error occurs due to the way the configuration library processes queries and can be safely ignored (This problem will not be fixed any time soon as this implementation does not affect the server in any way).
 
 **Example:**
