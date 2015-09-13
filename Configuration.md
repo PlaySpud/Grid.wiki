@@ -13,11 +13,12 @@ The following elements are available within the ``global`` configuration section
 **Allows default keyword:** Yes
 
 The following variables are currently available:
-| Variable | Description  | Example               |
-| -------- | ------------ | --------------------- |
-| %1$s     | Channel Name | ```Global```          |
-| %2$s     | Display Name | ```HighLordAkkarin``` |
-| %3$s     | Message      | ```Hey, there!```     |
+
+Variable | Description  | Example              
+-------- | ------------ | ---------------------
+%1$s     | Channel Name | ```Global```         
+%2$s     | Display Name | ```HighLordAkkarin```
+%3$s     | Message      | ```Hey, there!```    
 
 ## defaultChannel
 **Description:** Defines the global channel to subscribe to.
