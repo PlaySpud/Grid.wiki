@@ -1,3 +1,8 @@
+# Requirements
+* Java 8 (or newer)
+* BungeeCord #1050 (or newer)
+* Common Sense
+
 # Distributions
 Grid is distributed in two flavors that are designed for users of different experience levels:
 * Universal (entry level)
