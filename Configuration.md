@@ -55,5 +55,5 @@ The following options are available for overriding within those blocks:
 ## defaultChannel
 **Description:** Defines the server channel to subscribe to.<br>
 **Type:** ```String```<br>
-**Default:** ```"Global"```<br>
+**Default:** ```null```<br>
 **Allows default keyword:** Yes (equal to undefined)
