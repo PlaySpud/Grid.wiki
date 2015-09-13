@@ -7,9 +7,9 @@ This document outlines all available configuration options organized by their se
 The following elements are available within the ``global`` configuration section:
 
 ## format
-**Description:** Defines the format applied to all chat messages.
-**Type:** ```String```
-**Default:** ```"[%1$s] <%2$s> %3$s"```
+**Description:** Defines the format applied to all chat messages.<br>
+**Type:** ```String```<br>
+**Default:** ```"[%1$s] <%2$s> %3$s"```<br>
 **Allows default keyword:** Yes
 
 The following variables are currently available:
@@ -21,21 +21,21 @@ Variable | Description  | Example
 %3$s     | Message      | ```Hey, there!```    
 
 ## defaultChannel
-**Description:** Defines the global channel to subscribe to.
-**Type:** ```String```
-**Default:** ```"Global"```
+**Description:** Defines the global channel to subscribe to.<br>
+**Type:** ```String```<br>
+**Default:** ```"Global"```<br>
 **Allows default keyword:** Yes
 
 ## registerShorthandCommands
-**Description:** Defines whether shorthand commands like /g (global), /l (local server) and /c (channel) are registered.
-**Type:** ```Boolean```
-**Default:** ```true```
+**Description:** Defines whether shorthand commands like /g (global), /l (local server) and /c (channel) are registered.<br>
+**Type:** ```Boolean```<br>
+**Default:** ```true```<br>
 **Allows default keyword:** Yes
 
 ## channels
 **Description:** Defines a list of available channels.
-**Type:** ```String Array```
-**Default:** ```["Global", "Admins"]```
+**Type:** ```String Array```<br>
+**Default:** ```["Global", "Admins"]```<br>
 **Allows default keyword:** Yes
 
 # Autosubscribe
@@ -53,7 +53,7 @@ In addition to the ```global``` and ```autosubscribe``` groups, it's possible to
 The following options are available for overriding within those blocks:
 
 ## defaultChannel
-**Description:** Defines the server channel to subscribe to.
-**Type:** ```String```
-**Default:** ```"Global"```
+**Description:** Defines the server channel to subscribe to.<br>
+**Type:** ```String```<br>
+**Default:** ```"Global"```<br>
 **Allows default keyword:** Yes (equal to undefined)
