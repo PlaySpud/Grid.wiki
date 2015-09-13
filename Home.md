@@ -13,3 +13,4 @@ Grid is a simple and lightweight chat management system for [BungeeCord](https:/
 1. [Configuration](Configuration)
 1. [Permissions](Permissions)
 1. [Commands](Commands)
+1. [FAQ](FAQ)
