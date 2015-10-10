@@ -6,7 +6,7 @@ grid.command.message.``<channel>```     | Allows users to talk in a certain chan
 grid.command.subscribe.``<channel>```   | Allows users to subscribe to a certain channel.
 grid.command.unsubscribe.``<channel>``` | Allows users to un-subscribe from a certain channel. **Applies to global and server channels**
 
-**Note:** Uses of ``<channel>``` are to be replaced with the channel names you want to grant access to.
+**Note:** Uses of ```<channel>``` are to be replaced with the channel names you want to grant access to.
 For instance when granting access to a channel called ```global``` you would need to grant the permission node ```grid.command.message.global``` for users to be able to message it.
 
 # Auto-Subscribe
